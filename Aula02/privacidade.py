@@ -20,6 +20,8 @@ def parece_dado_pessoal(valor):
 
 
 if __name__ == "__main__":
+    
+
     with open(sys.argv[1], newline="", encoding="utf-8") as arquivo:
         leitor = csv.reader(arquivo)
         cabecalho = next(leitor)
