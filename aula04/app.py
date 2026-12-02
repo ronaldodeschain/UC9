@@ -1,13 +1,13 @@
 """Apresentação: mostra o resultado; a regra fica em kits.regras."""
-from kits.regras import ler_quantidade
+from kits.regras import QuantidadeInvalida, ler_quantidade
 
 
 def descrever(texto):
     try:
         quantidade = ler_quantidade(texto)
-        return f"Quantidade pronta: {quantidad}"
-    except:
-        return "Entrada recusada: informe um inteiro maior que zero."
+        return f"Quantidade pronta: {quantidade}"
+    except QuantidadeInvalida:
+        return f"Entrada recusada: '{texto}'"
 
 
 if __name__ == "__main__":

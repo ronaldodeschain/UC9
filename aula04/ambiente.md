@@ -8,7 +8,6 @@
 | pip --version | pip 26.1.1  |
 | .venv/ no .gitignore? | sim  |
 
-requirements.txt: nope
+requirements.txt: criado
 
 Pendências:
-requirements ainda vazio
